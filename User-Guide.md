@@ -1,4 +1,4 @@
-#Requirements:
+# Requirements:
 
 * USB disk formatted in one of the following filesystem:-
     * FAT, NTFS, ext2/3/4 and or Btrf filesystem. However, **FAT filesystem is recommended** and ext2/3/4 and or Btrf 
@@ -6,7 +6,7 @@
 * Live linux as an ISO file of your choice.
 * Latest version of MultiBootUSB.
 
-#Installation:
+# Installation:
 
 * On Windows:-
     * The windows version of multbootusb is a standalone program. No installation is required. Simply download the 
@@ -35,7 +35,7 @@
     sudo ./install.py
     ```
 
-#Creating live linux on USB disk:
+# Creating live linux on USB disk:
 
 * Creating live Linux on a USB disk involves three steps and clearly written as **Step 1**, **Step 2** and **Step 3** in 
 **bold** letters on the right side of multibootusb GUI. Step wise operations are shown below:- 
@@ -66,17 +66,17 @@
         * After successful install, the installed distro is displayed in the list box, seen on the left side of GUI. 
         The list box will list all the distros installed via multibootusb every time you open multibootusb. 
 
-#Adding new/additional live Linux:
+# Adding new/additional live Linux:
 * Adding addition and new live linux is simple process. Just follow the **Step 1**, **Step 2** and **Step 3** mentioned in the
      **Creating live linux on USB disk** section above. 
 
-#Removing/Uninstalling distro:
+# Removing/Uninstalling distro:
 * You can only uninstall distros installed by multibootusb. 
 * To do that you must select a disto from the list and choose "Uninstall Distro" button. A Review Selection window will 
 popup and ask you to confirm. Click on the Yes btton to remove installed distro. The progress bar will indicate the 
 progress of the uninstall process. You will get the completion message after successful uninstall of the selected distro.
  
-#Reinstalling Syslinux:
+# Reinstalling Syslinux:
 * There might be a situation you may want to install syslinux for various reasons like using other live usb creator will 
 remove syslinux installation performed by multibootusb. In such a situation you can reinstall syslinux using syslinux tab.
 * Go to Syslinu tab --> Install Syslinux section --> Choose any of the method listed and click on "Install" button.
@@ -87,7 +87,7 @@ remove syslinux installation performed by multibootusb. In such a situation you 
  * You can view and edit syslinux.cfg file located under multibootusb directory using the feature provided with multibootusb.
     Syslinu tab --> Edit Syslinux.cfg section --> Click on "Edit" button. This action will open syslinux.cfg in a text editor.
     
-#Test your ISO and USB with QEMU option:
+# Test your ISO and USB with QEMU option:
  * Testing your downloaded ISO and USB installation is useful as need of rebooting your system is not required. multibootusb provides 
  an option to do this as well. 
  * QEMU binaries are shipped with Windows as default. But for Linux you need to install "qemu" package to avail this feature.  
@@ -105,5 +105,5 @@ remove syslinux installation performed by multibootusb. In such a situation you 
      * Then choose your desired ram size and click on Boot USB button.
      * Your USB as listed in the combobox (in **Step 1**) will boot in a new separate window. 
 
-###Author
+### Author
  * Sundar.
