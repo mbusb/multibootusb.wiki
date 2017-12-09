@@ -1,0 +1,21 @@
+# Symptom
+
+GRUB2 can be booted from UEFI-only configuration, but falls into the shell and thus does not enter "normal" mode (i.e. the menu is not shown). 
+
+# Overview on Reported Cases
+
+| Reporter | Github Issue | With error messages | Used USB3.0 version | Additional Comments |
+| ----------------|------------|--------------------|--------------------|-----------------------|
+| martinedelbrock | [#242](https://github.com/mbusb/multibootusb/issues/242) | no | unknown | |
+| eaglerainbow | [#242](https://github.com/mbusb/multibootusb/issues/242) | no | pen: USB3.0, port: USB2.0 and USB3.0 | |
+| EnforcerZhukov | [#209](https://github.com/mbusb/multibootusb/issues/209) | no | unknown | |
+| openprivacy | [#209](https://github.com/mbusb/multibootusb/issues/209) | no | pen: USB3.0, port: unknown | |
+| inthought | [#209](https://github.com/mbusb/multibootusb/issues/209) | no | unknown | tested on HP & Dell notebook |
+| prudx | [#209](https://github.com/mbusb/multibootusb/issues/209) | no | unknown | tested on Lenovo notebook |
+| Honiix | [#209](https://github.com/mbusb/multibootusb/issues/209) | no | unknown | has access to many HP and Lenovo notebooks for tests |
+| nerijus | [#209](https://github.com/mbusb/multibootusb/issues/209)/[#239](https://github.com/mbusb/multibootusb/issues/239) | yes (at runtime of multibootusb) | unknown | | |
+| randyrandersn | [#186](https://github.com/mbusb/multibootusb/issues/186) | no | unknown | | |
+| berturion | [#186](https://github.com/mbusb/multibootusb/issues/186) | no | unknown | | | 
+| derEremit | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | unknown | | | 
+| dezmondgoff | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | unknown | | | 
+| gene1wood | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | unknown | | | 
