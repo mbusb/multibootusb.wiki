@@ -6,6 +6,7 @@ GRUB2 can be booted from UEFI-only configuration, but falls into the shell and t
 
 | Reporter | Github Issue | With error messages | Used USB3.0 version | Additional Comments |
 | ----------------|------------|--------------------|--------------------|-----------------------|
+| tobiasBora | [#242](https://github.com/mbusb/multibootusb/issues/242) | no | pen: unknown, port: USB3.0 | works in USB2.0 slot, `ls` hanging for ~1min both in USB3.0 and USB2.0 port |
 | martinedelbrock | [#242](https://github.com/mbusb/multibootusb/issues/242) | no | unknown | |
 | eaglerainbow | [#242](https://github.com/mbusb/multibootusb/issues/242) | no | pen: USB3.0, port: USB2.0 and USB3.0 | |
 | EnforcerZhukov | [#209](https://github.com/mbusb/multibootusb/issues/209) | no | unknown | |
