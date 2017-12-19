@@ -19,4 +19,4 @@ GRUB2 can be booted from UEFI-only configuration, but falls into the shell and t
 | berturion | [#186](https://github.com/mbusb/multibootusb/issues/186) | no | unknown | | | 
 | derEremit | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | pen: USB3.0, port: USB3.0 | | | 
 | dezmondgoff | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | unknown | | | 
-| gene1wood | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | unknown | | reproducible each time after having starting an OS / warm-boot situation | 
+| gene1wood | [#165](https://github.com/mbusb/multibootusb/issues/165) | no | unknown | reproducible each time after having starting an OS / warm-boot situation | 
