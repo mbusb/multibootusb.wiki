@@ -16,6 +16,13 @@
 |------------|:-----------:|:---------:|
 | 10.2.0     |  ? | ? |
 
+# Windows
+
+| Version    | Legacy Boot | UEFI-Boot |
+|------------|:-----------:|:---------:|
+| 10 - 1909  | yes    | no  |
+
+
 # Tools
 
 | Name    | Legacy Boot | UEFI-Boot |
