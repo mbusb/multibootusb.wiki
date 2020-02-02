@@ -2,7 +2,7 @@
 
 | Version    | Legacy Boot | UEFI-Boot |
 |------------|:-----------:|:---------:|
-| 18.04.3 Desktop |  ? | ? |
+| 18.04.3 Desktop |  9.2.0: yes | 9.2.0: yes |
 
 
 # Debian
@@ -14,7 +14,7 @@
 ## Debian Live
 | Version    | Legacy Boot | UEFI-Boot |
 |------------|:-----------:|:---------:|
-| 10.2.0     |  ? | ? |
+| 10.2.0     | 9.2.0: fail | 9.2.0: yes |
 
 # Windows
 
@@ -28,7 +28,7 @@
 | Name    | Legacy Boot | UEFI-Boot |
 |---------|:-----------:|:---------:|
 | Gparted Live 1.1.0-1 |  9.2.0: yes | 9.2.0: yes |
-| Clonezilla Live 2.6.4-10 | ? | ? |
+| Clonezilla Live 2.6.4-10 | 9.2.0: yes | 9.2.0: yes |
 | Passmark Memtest86 8.3 Free USB | not supported by tool | 9.2.0: no |
 
 # Others
