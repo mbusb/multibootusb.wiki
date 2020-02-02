@@ -14,7 +14,7 @@
 ## Debian Live
 | Version    | Legacy Boot | UEFI-Boot |
 |------------|:-----------:|:---------:|
-| 10.2.0     | 9.2.0: fail | 9.2.0: yes |
+| 10.2.0     | 9.2.0: fail ([#474](https://github.com/mbusb/multibootusb/issues/474)) | 9.2.0: yes |
 
 # Windows
 
