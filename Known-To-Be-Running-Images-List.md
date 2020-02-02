@@ -20,16 +20,16 @@
 
 | Version    | Legacy Boot | UEFI-Boot |
 |------------|:-----------:|:---------:|
-| 10 Release 1909  | yes    | no  |
+| 10 Release 1909  | 9.2.0: yes    | 9.2.0: no  |
 
 
 # Tools
 
 | Name    | Legacy Boot | UEFI-Boot |
 |---------|:-----------:|:---------:|
-| Gparted Live 1.1.0-1 |  yes | yes |
+| Gparted Live 1.1.0-1 |  9.2.0: yes | 9.2.0: yes |
 | Clonezilla Live 2.6.4-10 | ? | ? |
-| Passmark Memtest86 8.3 Free USB | not supported by tool | no |
+| Passmark Memtest86 8.3 Free USB | not supported by tool | 9.2.0: no |
 
 # Others
 | Name    | Legacy Boot | UEFI-Boot |
