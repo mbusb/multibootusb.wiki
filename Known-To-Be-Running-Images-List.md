@@ -20,7 +20,7 @@
 
 | Version    | Legacy Boot | UEFI-Boot |
 |------------|:-----------:|:---------:|
-| 10 - 1909  | yes    | no  |
+| 10 Release 1909  | yes    | no  |
 
 
 # Tools
