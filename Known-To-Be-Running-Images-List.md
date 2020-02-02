@@ -1,0 +1,26 @@
+# Ubuntu
+
+| Version    | Legacy Boot | UEFI-Boot |
+|------------|:-----------:|:---------:|
+| 18.04.3 Desktop |  ? | ? |
+
+
+# Debian
+
+## Debian Installer
+
+## Debian Live
+| Version    | Legacy Boot | UEFI-Boot |
+|------------|:-----------:|:---------:|
+| 10.2.0     |  ? | ? |
+
+# Tools
+
+| Name    | Legacy Boot | UEFI-Boot |
+|---------|:-----------:|:---------:|
+| Gparted Live 1.1.0-1 |  yes | yes |
+| Clonezilla Live 2.6.4-10 | ? | ? |
+
+# Others
+| Name    | Legacy Boot | UEFI-Boot |
+|---------|:-----------:|:---------:|
