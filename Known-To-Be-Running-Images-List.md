@@ -8,6 +8,8 @@
 # Debian
 
 ## Debian Installer
+| Version    | Legacy Boot | UEFI-Boot |
+|------------|:-----------:|:---------:|
 
 ## Debian Live
 | Version    | Legacy Boot | UEFI-Boot |
