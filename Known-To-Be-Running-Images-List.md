@@ -30,6 +30,7 @@
 | Gparted Live 1.1.0-1 |  9.2.0: yes | 9.2.0: yes |
 | Clonezilla Live 2.6.4-10 | 9.2.0: yes | 9.2.0: yes |
 | Passmark Memtest86 8.3 Free USB | not supported by tool | 9.2.0: no |
+| Memtest86+ | 9.2.0: image not supported by MBUSB | 9.2.0 image not supported by MBUSB |
 
 # Others
 | Name    | Legacy Boot | UEFI-Boot |
