@@ -20,7 +20,7 @@
 
 | Version    | Legacy Boot | UEFI-Boot |
 |------------|:-----------:|:---------:|
-| 10 Release 1909  | 9.2.0: yes    | 9.2.0: no  |
+| 10 Release 1909  | 9.2.0: yes    | 9.2.0: no ([#425](https://github.com/mbusb/multibootusb/issues/425))  |
 
 
 # Tools
